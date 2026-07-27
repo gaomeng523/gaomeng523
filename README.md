@@ -16,7 +16,7 @@
 
 I'm **笛卡尔的心跳**, a 🌱 **Java backend learner** 🌱 focused on Spring Boot and algorithms.
 
-🌐 [My website](https://gaomeng523.github.io)
+🌐 [My website](https://gaomeng523-github-io.pages.dev)
 
 ---
 
