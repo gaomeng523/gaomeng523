@@ -41,7 +41,7 @@ I'm **笛卡尔的心跳**, a 🌱 **Java backend learner** 🌱 focused on Spri
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gaomeng523&theme=dark&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com/?user=gaomeng523&theme=dark&hide_border=true" alt="Streak" />
 </p>
 
 <!--
